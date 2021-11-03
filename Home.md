@@ -14,13 +14,12 @@ This version contains some improvements:
 > * cooldown int : test cooldown time between test steps (default 10)
 > * duration int : iperf3 test duration (in seconds) (default 10)
 > * groups int :	how many groups of {w1, w2, w3} the test must launch (for scalability tests) (default 1)
+> * step int: MSS step size (in bytes) (default 64)
+> * tool string : select test tool (all, iperf or netperf) (default "all")
 > * proto string : select iperf test protocol (all, tcp, sctp or udp) (default "all")
 > * sctprate string :Tx rate (in Mbps) to be applied on iperf SCTP test for each of the 5 test flows, up to five comma separated values (e.g. 23,45,23,67,78) 
-> * step int: MSS step size (in bytes) (default 64)
 > * tcprate string : Tx rates (in Mbps) to be applied on iperf for each of the 5 test flow, up to five comma separated values (e.g. 23,45,23,67,78) 
-> * tool string : select test tool (all, iperf or netperf) (default "all")
 > * udprate string : Tx rate (in Mbps) to be applied on iperf UDP test for each of the 4 test flows, up to four comma separated values (e.g. 23,45,23,67) 
-
 
 The orchestrator:
 * first waits for all pods to announce themselves
